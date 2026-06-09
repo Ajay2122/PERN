@@ -1,11 +1,8 @@
 # Dependencies
 node_modules/
+client/node_modules/
 
 # Environment variables
-.env
-.env.local
-.env.development
-.env.production
 
 # Logs
 logs/
@@ -26,7 +23,6 @@ build/
 Thumbs.db
 
 # IDE files
-.vscode/
 .idea/
 
 # Coverage
@@ -38,3 +34,7 @@ temp/
 
 # Claude Code local config
 .claude/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
